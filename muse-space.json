@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "衣柜换装店",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "换装",
+    "衣柜",
+    "穿搭",
+    "养成"
+  ],
+  "summary": "36套穿搭一键换装，主题包解锁与穿搭日记",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "bilibili": "",
+      "douyin": "",
+      "xiaohongshu": "",
+      "x": ""
+    }
+  }
+}

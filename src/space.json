@@ -1,0 +1,8 @@
+{
+  "description": "角色衣柜换装空间：多套穿搭收藏一键换装、换装包、服装店。",
+  "entry": "client/dist/index.html",
+  "name": "衣柜换装店",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "wardrobe-dressup"
+}
